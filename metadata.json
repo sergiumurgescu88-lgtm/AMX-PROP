@@ -1,0 +1,6 @@
+{
+  "name": "AMXprop — Executive Business Plan",
+  "description": "Mobile-first bilingual (English & Arabic) executive business plan, compensation architecture, and interactive financial simulator for AMXprop (amteam.live).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
