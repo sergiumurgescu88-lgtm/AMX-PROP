@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Fundal transparent -->
+  
+  <!-- Lumânare Bullish (Stânga) -->
+  <line x1="30" y1="20" x2="30" y2="80" stroke="#10b981" stroke-width="4" stroke-opacity="0.8"/>
+  <rect x="22" y="35" width="16" height="30" fill="#10b981" fill-opacity="0.6" rx="2"/>
+  
+  <!-- Lumânare Bearish/Neutră (Mijloc, dominantă) -->
+  <line x1="50" y1="10" x2="50" y2="90" stroke="#f8fafc" stroke-width="4" stroke-opacity="0.9"/>
+  <rect x="42" y="25" width="16" height="40" fill="#f8fafc" fill-opacity="0.7" rx="2"/>
+  
+  <!-- Lumânare Bullish (Dreapta) -->
+  <line x1="70" y1="30" x2="70" y2="70" stroke="#10b981" stroke-width="4" stroke-opacity="0.8"/>
+  <rect x="62" y="40" width="16" height="20" fill="#10b981" fill-opacity="0.6" rx="2"/>
+</svg>
